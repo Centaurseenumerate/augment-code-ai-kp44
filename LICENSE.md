@@ -1,4 +1,4 @@
-# 
+# Open Source LangChain modèles. Avec système de plugins et protection de la vie privée — optimisé pour des performances et une efficacité maximales.
 
 
 
